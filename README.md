@@ -48,3 +48,31 @@ Only skills that clear AXIØM alignment at 90, with no HOLD and no veto. Raw har
 - `collections/great-cto` — 93.0 (2026-08-28)
 
 - `collections/notfair` — 95.3 (2026-08-28)
+
+- `skills/make-interfaces-feel-better` — 99.0 (2026-12-20)
+
+- `skills/improve-ui` — 96.4 (2026-12-20)
+
+- `skills/create-design-md` — 90.5 (2026-12-20)
+
+- `skills/fixing-accessibility` — 90.0 (2026-12-20)
+
+- `skills/remove-animations` — 91.6 (2026-12-20)
+
+- `skills/review-animations` — 93.1 (2026-12-20)
+
+- `skills/interrupt-ui` — 90.0 (2026-12-20)
+
+- `skills/fix-layout-shift` — 93.3 (2026-12-20)
+
+- `skills/web-design-guidelines` — 90.3 (2026-12-20)
+
+- `skills/find-animation-opportunities` — 91.6 (2026-12-20)
+
+- `skills/break-ui` — 90.0 (2026-12-20)
+
+- `skills/choreograph` — 90.0 (2026-12-20)
+
+- `skills/fixing-motion-performance` — 90.0 (2026-12-20)
+
+- `skills/emil-design-eng` — 90.0 (2026-12-20)
